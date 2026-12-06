@@ -1,1 +1,507 @@
-aW1wb3J0IFN3aWZ0VUkKCnByaXZhdGUgZW51bSBFZGl0b3JQYW5lbDogU3RyaW5nLCBJZGVudGlmaWFibGUgewogIGNhc2UgcGlja2VyLCBwcmVzZXRzLCBzaXplCiAgdmFyIGlkOiBTdHJpbmcgeyByYXdWYWx1ZSB9Cn0Kc3RydWN0IENhbnZhc0VkaXRvcjogVmlldyB7CiAgQFN0YXRlIHZhciBwcm9maWxlOiBUVlByb2ZpbGUKICBARW52aXJvbm1lbnQoUmVtb3RlU3RvcmUuc2VsZikgcHJpdmF0ZSB2YXIgc3RvcmUKICBARW52aXJvbm1lbnQoXC5kaXNtaXNzKSBwcml2YXRlIHZhciBkaXNtaXNzCiAgQEVudmlyb25tZW50KFwucmVtb3RlUGFsZXR0ZSkgcHJpdmF0ZSB2YXIgcAogIEBTdGF0ZSBwcml2YXRlIHZhciBzZWxlY3RlZDogU3RyaW5nPwogIEBTdGF0ZSBwcml2YXRlIHZhciBwYW5lbDogRWRpdG9yUGFuZWw/CiAgQFN0YXRlIHByaXZhdGUgdmFyIGhpc3RvcnkgPSBbVFZQcm9maWxlXSgpCiAgQFN0YXRlIHByaXZhdGUgdmFyIHJlc2l6aW5nID0gZmFsc2UKICBwcml2YXRlIHZhciBjYW52YXM6IFJlbW90ZUNhbnZhcyB7IHByb2ZpbGUuY2FudmFzID8/IFJlbW90ZUNhbnZhcygpIH0KICBwcml2YXRlIHZhciBzZWxlY3RlZEl0ZW06IENhbnZhc0l0ZW0/IHsgY2FudmFzLml0ZW1zLmZpcnN0IHsgJDAuaWQgPT0gc2VsZWN0ZWQgfSB9CiAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICBOYXZpZ2F0aW9uU3RhY2sgewogICAgICBWU3RhY2soc3BhY2luZzogMCkgewogICAgICAgIEhTdGFjayB7CiAgICAgICAgICBUZXh0KEwxMG4udGV4dCgiRHJhZyB0byBtb3ZlIMK3IHRhcCBmb3Igb3B0aW9ucyIpKS5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kU3R5bGUoCiAgICAgICAgICAgIENvbG9yKHJnYjogcC5tdXRlZCkpCiAgICAgICAgICBTcGFjZXIobWluTGVuZ3RoOiA0KQogICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgaWYgbGV0IHByZXZpb3VzID0gaGlzdG9yeS5wb3BMYXN0KCkgewogICAgICAgICAgICAgIHByb2ZpbGUgPSBwcmV2aW91cwogICAgICAgICAgICAgIHNlbGVjdGVkID0gbmlsCiAgICAgICAgICAgICAgcmVzaXppbmcgPSBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6ICJhcnJvdy51dHVybi5iYWNrd2FyZCIpLmZyYW1lKHdpZHRoOiA0NCwgaGVpZ2h0OiA0NCkKICAgICAgICAgIH0uZGlzYWJsZWQoaGlzdG9yeS5pc0VtcHR5KS5hY2Nlc3NpYmlsaXR5TGFiZWwoTDEwbi50ZXh0KCJVbmRvIGxheW91dCBjaGFuZ2UiKSkKICAgICAgICAgIEJ1dHRvbihMMTBuLnRleHQoIlByZXNldHMiKSkgeyBwYW5lbCA9IC5wcmVzZXRzIH0KICAgICAgICB9LnBhZGRpbmcoLmhvcml6b250YWwsIDE2KQogICAgICAgIEVkaXRvckRyYWdCb2FyZCgKICAgICAgICAgIGNhbnZhczogY2FudmFzLCBhcHBzOiBwcm9maWxlLmFwcHMsIHNlbGVjdGVkOiAkc2VsZWN0ZWQsIHJlc2l6aW5nOiAkcmVzaXppbmcsCiAgICAgICAgICBhcHBseTogY29tbWl0KQogICAgICAgIC8vIFNlbGVjdGlvbiBjaGFuZ2VzIGNvbnRlbnQsIG5ldmVyIHRoZSB2aWV3cG9ydCBoZWlnaHQgb3IgdGhlIGdyaWQncyB0b3VjaCBjb29yZGluYXRlcy4KICAgICAgICBIU3RhY2soc3BhY2luZzogOCkgewogICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgcGFuZWwgPSAucGlja2VyCiAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgIGlmIHNlbGVjdGVkSXRlbSA9PSBuaWwgewogICAgICAgICAgICAgIExhYmVsKEwxMG4udGV4dCgiQWRkIGNvbnRyb2xzIiksIHN5c3RlbUltYWdlOiAicGx1cyIpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogInBsdXMiKS5mcmFtZSh3aWR0aDogNDQsIGhlaWdodDogNDQpCiAgICAgICAgICAgIH0KICAgICAgICAgIH0uYWNjZXNzaWJpbGl0eUxhYmVsKEwxMG4udGV4dCgiQWRkIGNvbnRyb2xzIikpCiAgICAgICAgICBTY3JvbGxWaWV3KC5ob3Jpem9udGFsLCBzaG93c0luZGljYXRvcnM6IGZhbHNlKSB7CiAgICAgICAgICAgIEhTdGFjayhzcGFjaW5nOiA4KSB7CiAgICAgICAgICAgICAgaWYgbGV0IGl0ZW0gPSBzZWxlY3RlZEl0ZW0gewogICAgICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgICByZXNpemluZyA/IEwxMG4udGV4dCgiTW92ZSIpIDogTDEwbi50ZXh0KCJSZXNpemUiKSwKICAgICAgICAgICAgICAgICAgc3lzdGVtSW1hZ2U6IHJlc2l6aW5nID8gIm1vdmUuM2QiIDogImFycm93LnVwLmxlZnQuYW5kLmFycm93LmRvd24ucmlnaHQiCiAgICAgICAgICAgICAgICApIHsgcmVzaXppbmcudG9nZ2xlKCkgfQogICAgICAgICAgICAgICAgQnV0dG9uKCJcKGl0ZW0udykgw5cgXChpdGVtLmgpIikgeyBwYW5lbCA9IC5zaXplIH0KICAgICAgICAgICAgICAgIGlmICFpdGVtLmtpbmQua2V5cy5pc0VtcHR5IHsKICAgICAgICAgICAgICAgICAgQnV0dG9uKEwxMG4udGV4dCgiU3BsaXQiKSkgewogICAgICAgICAgICAgICAgICAgIGlmIGxldCBuZXh0ID0gY2FudmFzLnNwbGl0dGluZyhpdGVtLmlkKSB7CiAgICAgICAgICAgICAgICAgICAgICBjb21taXQobmV4dCkKICAgICAgICAgICAgICAgICAgICAgIHJlc2l6aW5nID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIGNhbnZhcy5qb2luaW5nKGl0ZW0uaWQpICE9IG5pbCB7CiAgICAgICAgICAgICAgICAgIEJ1dHRvbihMMTBuLnRleHQoIkpvaW4iKSkgewogICAgICAgICAgICAgICAgICAgIGlmIGxldCBuZXh0ID0gY2FudmFzLmpvaW5pbmcoaXRlbS5pZCkgewogICAgICAgICAgICAgICAgICAgICAgY29tbWl0KG5leHQpCiAgICAgICAgICAgICAgICAgICAgICByZXNpemluZyA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBCdXR0b24oTDEwbi50ZXh0KCJSZW1vdmUiKSwgc3lzdGVtSW1hZ2U6ICJ0cmFzaCIsIHJvbGU6IC5kZXN0cnVjdGl2ZSkgewogICAgICAgICAgICAgICAgICBjb21taXQoCiAgICAgICAgICAgICAgICAgICAgUmVtb3RlQ2FudmFzKGl0ZW1zOiBjYW52YXMuaXRlbXMuZmlsdGVyIHsgJDAuaWQgIT0gaXRlbS5pZCB9KQogICAgICAgICAgICAgICAgICAgICAgLnJlbW92aW5nRW1wdHlSb3dzKCkpCiAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gbmlsCiAgICAgICAgICAgICAgICAgIHJlc2l6aW5nID0gZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICB9IGVsc2UgaWYgY2FudmFzLmVtcHR5Um93cyA+IDAgewogICAgICAgICAgICAgICAgQnV0dG9uKEwxMG4udGV4dCgiUmVtb3ZlIGVtcHR5IHJvd3MiKSkgeyBjb21taXQoY2FudmFzLnJlbW92aW5nRW1wdHlSb3dzKCkpIH0uZm9udCgKICAgICAgICAgICAgICAgICAgLmNhcHRpb24pCiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LmJ1dHRvblN0eWxlKC5ib3JkZXJlZCkuY29udHJvbFNpemUoLnNtYWxsKQogICAgICAgICAgfQogICAgICAgIH0uZnJhbWUoaGVpZ2h0OiA1NikucGFkZGluZyguaG9yaXpvbnRhbCwgMTYpLmJhY2tncm91bmQoQ29sb3IocmdiOiBwLmJhY2tncm91bmQpKQogICAgICB9LmJhY2tncm91bmQoQ29sb3IocmdiOiBwLmJhY2tncm91bmQpKS5uYXZpZ2F0aW9uVGl0bGUoTDEwbi50ZXh0KCJDdXN0b21pemUgcmVtb3RlIikpCiAgICAgICAgLm5hdmlnYXRpb25CYXJUaXRsZURpc3BsYXlNb2RlKC5pbmxpbmUpLnRvb2xiYXIgewogICAgICAgICAgVG9vbGJhckl0ZW0ocGxhY2VtZW50OiAudG9wQmFyTGVhZGluZykgeyBCdXR0b24oTDEwbi50ZXh0KCJDYW5jZWwiKSkgeyBkaXNtaXNzKCkgfSB9CiAgICAgICAgICBUb29sYmFySXRlbShwbGFjZW1lbnQ6IC50b3BCYXJUcmFpbGluZykgewogICAgICAgICAgICBCdXR0b24oTDEwbi50ZXh0KCJEb25lIikpIHsKICAgICAgICAgICAgICBzdG9yZS5zYXZlUHJvZmlsZShwcm9maWxlKQogICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICB9LmZvbnRXZWlnaHQoLnNlbWlib2xkKQogICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIC5vbkFwcGVhciB7IGlmIHByb2ZpbGUuY2FudmFzID09IG5pbCB7IHByb2ZpbGUuY2FudmFzID0gc3RvcmUuY2FudmFzIH0gfQogICAgLnNoZWV0KGl0ZW06ICRwYW5lbCkgeyBwYW5lbCBpbgogICAgICBzd2l0Y2ggcGFuZWwgewogICAgICBjYXNlIC5wcmVzZXRzOgogICAgICAgIFByZXNldHNWaWV3KHByb2ZpbGU6IHByb2ZpbGUpIHsgbmV4dCBpbgogICAgICAgICAgaGlzdG9yeS5hcHBlbmQocHJvZmlsZSkKICAgICAgICAgIHByb2ZpbGUgPSBuZXh0CiAgICAgICAgICBzZWxlY3RlZCA9IG5pbAogICAgICAgICAgcmVzaXppbmcgPSBmYWxzZQogICAgICAgIH0KICAgICAgY2FzZSAucGlja2VyOgogICAgICAgIENvbnRyb2xQaWNrZXIocHJvZmlsZTogJHByb2ZpbGUpIHsgaXRlbSBpbgogICAgICAgICAgaWYgbGV0IG5leHQgPSBjYW52YXMuYWRkaW5nKGl0ZW0pIHsKICAgICAgICAgICAgY29tbWl0KG5leHQpCiAgICAgICAgICAgIHNlbGVjdGVkID0gaXRlbS5pZAogICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc3RvcmUubWVzc2FnZSA9IEwxMG4udGV4dCgKICAgICAgICAgICAgICAiVGhlcmXigJlzIG5vIHJvb20gZm9yIHRoYXQgY29udHJvbC4gUmVtb3ZlIG9yIHJlc2l6ZSBhbiBpdGVtIGZpcnN0LiIpCiAgICAgICAgICB9CiAgICAgICAgfQogICAgICBjYXNlIC5zaXplOgogICAgICAgIGlmIGxldCBpdGVtID0gc2VsZWN0ZWRJdGVtIHsKICAgICAgICAgIEV4YWN0U2l6ZVZpZXcoaXRlbTogaXRlbSkgeyB3LCBoIGluCiAgICAgICAgICAgIGlmIGxldCBuZXh0ID0gY2FudmFzLnJlc2l6aW5nKGl0ZW0uaWQsIHc6IHcsIGg6IGgpIHsKICAgICAgICAgICAgICBjb21taXQobmV4dCkKICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KICBwcml2YXRlIGZ1bmMgY29tbWl0KF8gbmV4dDogUmVtb3RlQ2FudmFzKSB7CiAgICBndWFyZCBuZXh0LnZhbGlkIGVsc2UgeyByZXR1cm4gfQogICAgaGlzdG9yeS5hcHBlbmQocHJvZmlsZSkKICAgIGlmIGhpc3RvcnkuY291bnQgPiAzMCB7IGhpc3RvcnkucmVtb3ZlRmlyc3QoKSB9CiAgICBwcm9maWxlLmNhbnZhcyA9IG5leHQKICB9Cn0KCnByaXZhdGUgc3RydWN0IEJvYXJkVG9wS2V5OiBQcmVmZXJlbmNlS2V5IHsKICBzdGF0aWMgdmFyIGRlZmF1bHRWYWx1ZTogQ0dGbG9hdCA9IDAKICBzdGF0aWMgZnVuYyByZWR1Y2UodmFsdWU6IGlub3V0IENHRmxvYXQsIG5leHRWYWx1ZTogKCkgLT4gQ0dGbG9hdCkgeyB2YWx1ZSA9IG5leHRWYWx1ZSgpIH0KfQoKLy8vIFB1cmUgZWRpdGluZyBzdXJmYWNlOiBkaXJlY3QgZHJhZ3MgaGF2ZSBubyBkZXBlbmRlbmN5IG9uIGEgc2VsZWN0ZWQgVFYgb3IgY29tbWFuZCBzZW5kZXIuCnByaXZhdGUgc3RydWN0IEVkaXRvckRyYWdCb2FyZDogVmlldyB7CiAgbGV0IGNhbnZhczogUmVtb3RlQ2FudmFzCiAgbGV0IGFwcHM6IFtBcHBTaG9ydGN1dF0KICBAQmluZGluZyB2YXIgc2VsZWN0ZWQ6IFN0cmluZz8KICBAQmluZGluZyB2YXIgcmVzaXppbmc6IEJvb2wKICBsZXQgYXBwbHk6IChSZW1vdGVDYW52YXMpIC0+IFZvaWQKICBARW52aXJvbm1lbnQoXC5yZW1vdGVQYWxldHRlKSBwcml2YXRlIHZhciBwCiAgQEVudmlyb25tZW50KFwuc2NlbmVQaGFzZSkgcHJpdmF0ZSB2YXIgcGhhc2UKICBAR2VzdHVyZVN0YXRlIHByaXZhdGUgdmFyIGNvbnRhY3QgPSBmYWxzZQogIEBTdGF0ZSBwcml2YXRlIHZhciBiYXNlOiBSZW1vdGVDYW52YXM/CiAgQFN0YXRlIHByaXZhdGUgdmFyIHByZXZpZXc6IFJlbW90ZUNhbnZhcz8KICBAU3RhdGUgcHJpdmF0ZSB2YXIgYWN0aXZlSUQ6IFN0cmluZz8KICBAU3RhdGUgcHJpdmF0ZSB2YXIgbW92aW5nID0gZmFsc2UKICBAU3RhdGUgcHJpdmF0ZSB2YXIgdHJhbnNsYXRpb246IENHU2l6ZSA9IC56ZXJvCiAgQFN0YXRlIHByaXZhdGUgdmFyIGRlc3RpbmF0aW9uOiBDYW52YXNJdGVtPwogIEBTdGF0ZSBwcml2YXRlIHZhciBpbnZhbGlkID0gZmFsc2UKICBAU3RhdGUgcHJpdmF0ZSB2YXIgYm9hcmRUb3A6IENHRmxvYXQgPSAwCiAgQFN0YXRlIHByaXZhdGUgdmFyIGxhc3RTY3JvbGwgPSBEYXRlLmRpc3RhbnRQYXN0CiAgcHJpdmF0ZSB2YXIgc2hvd246IFJlbW90ZUNhbnZhcyB7IHByZXZpZXcgPz8gY2FudmFzIH0KICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgIEdlb21ldHJ5UmVhZGVyIHsgZ2VvbWV0cnkgaW4KICAgICAgbGV0IGdhcDogQ0dGbG9hdCA9IDgKICAgICAgbGV0IGNlbGwgPSAoZ2VvbWV0cnkuc2l6ZS53aWR0aCAtIDMyIC0gNSAqIGdhcCkgLyA2CiAgICAgIGxldCByb3c6IENHRmxvYXQgPSA2NgogICAgICBsZXQgcm93cyA9IG1pbigyNCwgbWF4KDYsIHNob3duLnJvd3MgKyAyKSkKICAgICAgU2Nyb2xsVmlld1JlYWRlciB7IHNjcm9sbCBpbgogICAgICAgIFNjcm9sbFZpZXcgewogICAgICAgICAgWlN0YWNrKGFsaWdubWVudDogLnRvcExlYWRpbmcpIHsKICAgICAgICAgICAgRm9yRWFjaCgwLi48cm93cywgaWQ6IFwuc2VsZikgeyB5IGluCiAgICAgICAgICAgICAgRm9yRWFjaCgwLi48NiwgaWQ6IFwuc2VsZikgeyB4IGluCiAgICAgICAgICAgICAgICBCdXR0b24gewogICAgICAgICAgICAgICAgICBpZiBsZXQgc2VsZWN0ZWQsIGxldCBuZXh0ID0gY2FudmFzLnBsYWNpbmcoc2VsZWN0ZWQsIHg6IHgsIHk6IHkpIHsgYXBwbHkobmV4dCkgfQogICAgICAgICAgICAgICAgfSBsYWJlbDogewogICAgICAgICAgICAgICAgICBSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMTApLnN0cm9rZSgKICAgICAgICAgICAgICAgICAgICBDb2xvcihyZ2I6IHAub3V0bGluZSkub3BhY2l0eSgwLjE4KSwKICAgICAgICAgICAgICAgICAgICBzdHlsZTogU3Ryb2tlU3R5bGUobGluZVdpZHRoOiAxLCBkYXNoOiBbMywgNF0pCiAgICAgICAgICAgICAgICAgICkuZnJhbWUod2lkdGg6IGNlbGwsIGhlaWdodDogcm93KQogICAgICAgICAgICAgICAgfS5vZmZzZXQoeDogQ0dGbG9hdCh4KSAqIChjZWxsICsgZ2FwKSwgeTogQ0dGbG9hdCh5KSAqIChyb3cgKyBnYXApKQogICAgICAgICAgICAgICAgICAuYWNjZXNzaWJpbGl0eUxhYmVsKEwxMG4uZm9ybWF0KCJHcmlkIGNvbHVtbiAlbGQsIHJvdyAlbGQiLCB4ICsgMSwgeSArIDEpKQogICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBsZXQgZGVzdGluYXRpb24gewogICAgICAgICAgICAgIFJvdW5kZWRSZWN0YW5nbGUoY29ybmVyUmFkaXVzOiAyMikKICAgICAgICAgICAgICAgIC5maWxsKENvbG9yKHJnYjogaW52YWxpZCA/IDB4RkZCNEFCIDogcC5hY2NlbnQpLm9wYWNpdHkoMC4xMikpCiAgICAgICAgICAgICAgICAub3ZlcmxheSgKICAgICAgICAgICAgICAgICAgUm91bmRlZFJlY3RhbmdsZShjb3JuZXJSYWRpdXM6IDIyKS5zdHJva2UoCiAgICAgICAgICAgICAgICAgICAgQ29sb3IocmdiOiBpbnZhbGlkID8gMHhGRkI0QUIgOiBwLmFjY2VudCksCiAgICAgICAgICAgICAgICAgICAgc3R5bGU6IFN0cm9rZVN0eWxlKGxpbmVXaWR0aDogMiwgZGFzaDogaW52YWxpZCA/IFs1LCA0XSA6IFtdKSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIC5vdmVybGF5KGFsaWdubWVudDogLnRvcFRyYWlsaW5nKSB7CiAgICAgICAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6IGludmFsaWQgPyAieG1hcmsuY2lyY2xlLmZpbGwiIDogImNoZWNrbWFyay5jaXJjbGUuZmlsbCIpCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoNSkuZm9yZWdyb3VuZFN0eWxlKENvbG9yKHJnYjogaW52YWxpZCA/IDB4RkZCNEFCIDogcC5hY2NlbnQpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmZyYW1lKAogICAgICAgICAgICAgICAgICB3aWR0aDogQ0dGbG9hdChkZXN0aW5hdGlvbi53KSAqIChjZWxsICsgZ2FwKSAtIGdhcCwKICAgICAgICAgICAgICAgICAgaGVpZ2h0OiBDR0Zsb2F0KGRlc3RpbmF0aW9uLmgpICogKHJvdyArIGdhcCkgLSBnYXAKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIC5vZmZzZXQoCiAgICAgICAgICAgICAgICAgIHg6IENHRmxvYXQoZGVzdGluYXRpb24ueCkgKiAoY2VsbCArIGdhcCksIHk6IENHRmxvYXQoZGVzdGluYXRpb24ueSkgKiAocm93ICsgZ2FwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgLmFsbG93c0hpdFRlc3RpbmcoZmFsc2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gU3RhYmxlIHNvdXJjZSBpdGVtcyBrZWVwIHRoZSByZWNvZ25pemVyIGF0dGFjaGVkIHdoaWxlIG5laWdoYm9ycyBwcmV2aWV3IG5ldyBwb3NpdGlvbnMuCiAgICAgICAgICAgIEZvckVhY2goY2FudmFzLml0ZW1zKSB7IG9yaWdpbmFsIGluCiAgICAgICAgICAgICAgaXRlbVZpZXcoCiAgICAgICAgICAgICAgICBmb3I6IG9yaWdpbmFsLCBjZWxsOiBjZWxsLCByb3c6IHJvdywgZ2FwOiBnYXAsIHJvd3M6IHJvd3MsIGdlb21ldHJ5OiBnZW9tZXRyeSwKICAgICAgICAgICAgICAgIHNjcm9sbDogc2Nyb2xsKQogICAgICAgICAgICB9CiAgICAgICAgICB9LmZyYW1lKAogICAgICAgICAgICB3aWR0aDogZ2VvbWV0cnkuc2l6ZS53aWR0aCAtIDMyLCBoZWlnaHQ6IENHRmxvYXQocm93cykgKiAocm93ICsgZ2FwKSwKICAgICAgICAgICAgYWxpZ25tZW50OiAudG9wTGVhZGluZwogICAgICAgICAgKQogICAgICAgICAgLmNvb3JkaW5hdGVTcGFjZShuYW1lOiAiZWRpdG9yLWJvYXJkIikKICAgICAgICAgIC5iYWNrZ3JvdW5kKAogICAgICAgICAgICBHZW9tZXRyeVJlYWRlciB7IGJvYXJkIGluCiAgICAgICAgICAgICAgQ29sb3IuY2xlYXIucHJlZmVyZW5jZSgKICAgICAgICAgICAgICAgIGtleTogQm9hcmRUb3BLZXkuc2VsZiwgdmFsdWU6IGJvYXJkLmZyYW1lKGluOiAubmFtZWQoImVkaXRvci12aWV3cG9ydCIpKS5taW5ZKQogICAgICAgICAgICB9CiAgICAgICAgICApCiAgICAgICAgICAucGFkZGluZyguaG9yaXpvbnRhbCwgMTYpCiAgICAgICAgICBDb2xvci5jbGVhci5mcmFtZShoZWlnaHQ6IDEpLmlkKCJlZGl0b3ItYm90dG9tIikKICAgICAgICB9LnNjcm9sbEluZGljYXRvcnMoLmhpZGRlbikuY29vcmRpbmF0ZVNwYWNlKG5hbWU6ICJlZGl0b3Itdmlld3BvcnQiKQogICAgICAgICAgLm9uUHJlZmVyZW5jZUNoYW5nZShCb2FyZFRvcEtleS5zZWxmKSB7IGJvYXJkVG9wID0gJDAgfQogICAgICAgICAgLnNjcm9sbERpc2FibGVkKGJhc2UgIT0gbmlsKQogICAgICB9CiAgICB9CiAgICAub25DaGFuZ2Uob2Y6IGNvbnRhY3QpIHsgXywgYWN0aXZlIGluIGlmICFhY3RpdmUgJiYgYmFzZSAhPSBuaWwgeyBjbGVhcigpIH0gfQogICAgLm9uQ2hhbmdlKG9mOiBwaGFzZSkgeyBfLCB2YWx1ZSBpbiBpZiB2YWx1ZSAhPSAuYWN0aXZlIHsgY2xlYXIoKSB9IH0KICAgIC5vbkRpc2FwcGVhciB7IGNsZWFyKCkgfQogIH0KICBwcml2YXRlIGZ1bmMgaXRlbVZpZXcoCiAgICBmb3Igb3JpZ2luYWw6IENhbnZhc0l0ZW0sIGNlbGw6IENHRmxvYXQsIHJvdzogQ0dGbG9hdCwgZ2FwOiBDR0Zsb2F0LCByb3dzOiBJbnQsCiAgICBnZW9tZXRyeTogR2VvbWV0cnlQcm94eSwgc2Nyb2xsOiBTY3JvbGxWaWV3UHJveHkKICApIC0+IHNvbWUgVmlldyB7CiAgICBsZXQgdmlzdWFsID0gc2hvd24uaXRlbXMuZmlyc3QgeyAkMC5pZCA9PSBvcmlnaW5hbC5pZCB9ID8/IG9yaWdpbmFsCiAgICBsZXQgZmxvYXRpbmcgPSBhY3RpdmVJRCA9PSBvcmlnaW5hbC5pZCAmJiBtb3ZpbmcKICAgIGxldCBvcmlnaW4gPSBmbG9hdGluZyA/IG9yaWdpbmFsIDogdmlzdWFsCiAgICBsZXQgYXBwID0gYXBwcy5maXJzdCB7ICQwLnRhcmdldCA9PSBvcmlnaW5hbC5hcHAgfQogICAgcmV0dXJuIEVkaXRvckl0ZW1QcmV2aWV3KGl0ZW06IHZpc3VhbCwgYXBwOiBhcHApCiAgICAgICAgICAgICAgICAuZnJhbWUoCiAgICAgICAgICAgICAgICAgIHdpZHRoOiBDR0Zsb2F0KHZpc3VhbC53KSAqIChjZWxsICsgZ2FwKSAtIGdhcCwKICAgICAgICAgICAgICAgICAgaGVpZ2h0OiBDR0Zsb2F0KHZpc3VhbC5oKSAqIChyb3cgKyBnYXApIC0gZ2FwCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZCgKICAgICAgICAgICAgICAgICAgQ29sb3IocmdiOiBwLmJhY2tncm91bmQpLm9wYWNpdHkoZmxvYXRpbmcgPyAwLjkgOiAwKSwKICAgICAgICAgICAgICAgICAgaW46IFJvdW5kZWRSZWN0YW5nbGUoY29ybmVyUmFkaXVzOiAyMikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIC5vdmVybGF5KAogICAgICAgICAgICAgICAgICBSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMjIpLnN0cm9rZSgKICAgICAgICAgICAgICAgICAgICBvcmlnaW5hbC5pZCA9PSBzZWxlY3RlZCA/IENvbG9yKHJnYjogaW52YWxpZCA/IDB4RkZCNEFCIDogcC5hY2NlbnQpIDogLmNsZWFyLAogICAgICAgICAgICAgICAgICAgIGxpbmVXaWR0aDogMikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIC5vdmVybGF5KGFsaWdubWVudDogLmJvdHRvbVRyYWlsaW5nKSB7CiAgICAgICAgICAgICAgICAgIGlmIG9yaWdpbmFsLmlkID09IHNlbGVjdGVkICYmIHJlc2l6aW5nIHsKICAgICAgICAgICAgICAgICAgICBJbWFnZShzeXN0ZW1OYW1lOiAiYXJyb3cuZG93bi5yaWdodCIpLmZvbnQoLmhlYWRsaW5lKS5mb3JlZ3JvdW5kU3R5bGUoCiAgICAgICAgICAgICAgICAgICAgICBDb2xvcihyZ2I6IHAuYmFja2dyb3VuZCkKICAgICAgICAgICAgICAgICAgICApLmZyYW1lKHdpZHRoOiA0MCwgaGVpZ2h0OiA0MCkuYmFja2dyb3VuZChDb2xvcihyZ2I6IHAuYWNjZW50KSwgaW46IENpcmNsZSgpKQogICAgICAgICAgICAgICAgICAgICAgLm9mZnNldCh4OiAzLCB5OiAzKQogICAgICAgICAgICAgICAgICAgICAgLmhpZ2hQcmlvcml0eUdlc3R1cmUoCiAgICAgICAgICAgICAgICAgICAgICAgIERyYWdHZXN0dXJlKG1pbmltdW1EaXN0YW5jZTogMSwgY29vcmRpbmF0ZVNwYWNlOiAubmFtZWQoImVkaXRvci1ib2FyZCIpKQogICAgICAgICAgICAgICAgICAgICAgICAgIC51cGRhdGluZygkY29udGFjdCkgeyBfLCBzdGF0ZSwgXyBpbiBzdGF0ZSA9IHRydWUgfQogICAgICAgICAgICAgICAgICAgICAgICAgIC5vbkNoYW5nZWQgeyB2YWx1ZSBpbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlUmVzaXplKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcmlnaW5hbCwgdmFsdWUudHJhbnNsYXRpb24sIGNlbGw6IGNlbGwsIHJvdzogcm93LCBnYXA6IGdhcCkKICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgLm9uRW5kZWQgeyB2YWx1ZSBpbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlUmVzaXplKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcmlnaW5hbCwgdmFsdWUudHJhbnNsYXRpb24sIGNlbGw6IGNlbGwsIHJvdzogcm93LCBnYXA6IGdhcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgLmFjY2Vzc2liaWxpdHlMYWJlbCgKICAgICAgICAgICAgICAgICAgICAgICAgTDEwbi5mb3JtYXQoIlJlc2l6ZSAlQCIsIG9yaWdpbmFsLmNvbW1hbmQ/LnRpdGxlID8/IG9yaWdpbmFsLmtpbmQudGl0bGUpKQogICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuY29udGVudFNoYXBlKFJlY3RhbmdsZSgpKQogICAgICAgICAgICAgICAgLm9uVGFwR2VzdHVyZSB7CiAgICAgICAgICAgICAgICAgIGd1YXJkIGJhc2UgPT0gbmlsIGVsc2UgeyByZXR1cm4gfQogICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IG9yaWdpbmFsLmlkCiAgICAgICAgICAgICAgICAgIHJlc2l6aW5nID0gZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5oaWdoUHJpb3JpdHlHZXN0dXJlKAogICAgICAgICAgICAgICAgICBEcmFnR2VzdHVyZShtaW5pbXVtRGlzdGFuY2U6IDQsIGNvb3JkaW5hdGVTcGFjZTogLm5hbWVkKCJlZGl0b3ItYm9hcmQiKSkKICAgICAgICAgICAgICAgICAgICAudXBkYXRpbmcoJGNvbnRhY3QpIHsgXywgc3RhdGUsIF8gaW4gc3RhdGUgPSB0cnVlIH0KICAgICAgICAgICAgICAgICAgICAub25DaGFuZ2VkIHsgdmFsdWUgaW4KICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZU1vdmUob3JpZ2luYWwsIHZhbHVlLnRyYW5zbGF0aW9uLCBjZWxsOiBjZWxsLCByb3c6IHJvdywgZ2FwOiBnYXApCiAgICAgICAgICAgICAgICAgICAgICBpZiBsZXQgZGVzdGluYXRpb24sIHZhbHVlLmxvY2F0aW9uLnkgKyBib2FyZFRvcCA+IGdlb21ldHJ5LnNpemUuaGVpZ2h0IC0gNDgsCiAgICAgICAgICAgICAgICAgICAgICAgIGRlc3RpbmF0aW9uLnkgKyBkZXN0aW5hdGlvbi5oID49IHJvd3MgLSAyLAogICAgICAgICAgICAgICAgICAgICAgICBEYXRlKCkudGltZUludGVydmFsU2luY2UobGFzdFNjcm9sbCkgPiAwLjIKICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgbGFzdFNjcm9sbCA9IERhdGUoKQogICAgICAgICAgICAgICAgICAgICAgICB3aXRoQW5pbWF0aW9uKC5lYXNlT3V0KGR1cmF0aW9uOiAwLjE1KSkgewogICAgICAgICAgICAgICAgICAgICAgICAgIHNjcm9sbC5zY3JvbGxUbygiZWRpdG9yLWJvdHRvbSIsIGFuY2hvcjogLmJvdHRvbSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAub25FbmRlZCB7IHZhbHVlIGluCiAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVNb3ZlKG9yaWdpbmFsLCB2YWx1ZS50cmFuc2xhdGlvbiwgY2VsbDogY2VsbCwgcm93OiByb3csIGdhcDogZ2FwKQogICAgICAgICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICBpbmNsdWRpbmc6IHJlc2l6aW5nICYmIHNlbGVjdGVkID09IG9yaWdpbmFsLmlkID8gLnN1YnZpZXdzIDogLmFsbAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgLmFjY2Vzc2liaWxpdHlFbGVtZW50KGNoaWxkcmVuOiAuaWdub3JlKQogICAgICAgICAgICAgICAgLmFjY2Vzc2liaWxpdHlMYWJlbCgKICAgICAgICAgICAgICAgICAgTDEwbi5mb3JtYXQoCiAgICAgICAgICAgICAgICAgICAgIiVALCBjb2x1bW4gJWxkLCByb3cgJWxkIiwKICAgICAgICAgICAgICAgICAgICBhcHBzLmZpcnN0IHsgJDAudGFyZ2V0ID09IG9yaWdpbmFsLmFwcCB9Py5uYW1lID8/IG9yaWdpbmFsLmNvbW1hbmQ/LnRpdGxlCiAgICAgICAgICAgICAgICAgICAgICA/PyBvcmlnaW5hbC5raW5kLnRpdGxlLCB2aXN1YWwueCArIDEsIHZpc3VhbC55ICsgMSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIC5hY2Nlc3NpYmlsaXR5QWRkVHJhaXRzKC5pc0J1dHRvbikKICAgICAgICAgICAgICAgIC5hY2Nlc3NpYmlsaXR5QWN0aW9uIHsKICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBvcmlnaW5hbC5pZAogICAgICAgICAgICAgICAgICByZXNpemluZyA9IGZhbHNlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuYWNjZXNzaWJpbGl0eUFjdGlvbihuYW1lZDogTDEwbi50ZXh0KCJNb3ZlIGRvd24iKSkgewogICAgICAgICAgICAgICAgICBtb3ZlQWNjZXNzaWJsZShvcmlnaW5hbCwgZHg6IDAsIGR5OiAxKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmFjY2Vzc2liaWxpdHlBY3Rpb24obmFtZWQ6IEwxMG4udGV4dCgiTW92ZSB1cCIpKSB7CiAgICAgICAgICAgICAgICAgIG1vdmVBY2Nlc3NpYmxlKG9yaWdpbmFsLCBkeDogMCwgZHk6IC0xKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmFjY2Vzc2liaWxpdHlBY3Rpb24obmFtZWQ6IEwxMG4udGV4dCgiTW92ZSBsZWZ0IikpIHsKICAgICAgICAgICAgICAgICAgbW92ZUFjY2Vzc2libGUob3JpZ2luYWwsIGR4OiAtMSwgZHk6IDApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuYWNjZXNzaWJpbGl0eUFjdGlvbihuYW1lZDogTDEwbi50ZXh0KCJNb3ZlIHJpZ2h0IikpIHsKICAgICAgICAgICAgICAgICAgbW92ZUFjY2Vzc2libGUob3JpZ2luYWwsIGR4OiAxLCBkeTogMCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5vZmZzZXQoCiAgICAgICAgICAgICAgICAgIHg6IENHRmxvYXQob3JpZ2luLngpICogKGNlbGwgKyBnYXApICsgKGZsb2F0aW5nID8gdHJhbnNsYXRpb24ud2lkdGggOiAwKSwKICAgICAgICAgICAgICAgICAgeTogQ0dGbG9hdChvcmlnaW4ueSkgKiAocm93ICsgZ2FwKSArIChmbG9hdGluZyA/IHRyYW5zbGF0aW9uLmhlaWdodCA6IDApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAuc2hhZG93KAogICAgICAgICAgICAgICAgICBjb2xvcjogLmJsYWNrLm9wYWNpdHkoZmxvYXRpbmcgPyAwLjI0IDogMCksIHJhZGl1czogZmxvYXRpbmcgPyAxMiA6IDAsCiAgICAgICAgICAgICAgICAgIHk6IGZsb2F0aW5nID8gNiA6IDAKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIC56SW5kZXgoZmxvYXRpbmcgPyAyIDogMSkKICB9CgogIHByaXZhdGUgZnVuYyBiZWdpbihfIGl0ZW06IENhbnZhc0l0ZW0sIG1vdmluZzogQm9vbCkgewogICAgaWYgYmFzZSA9PSBuaWwgewogICAgICBiYXNlID0gY2FudmFzCiAgICAgIGFjdGl2ZUlEID0gaXRlbS5pZAogICAgICBzZWxlY3RlZCA9IGl0ZW0uaWQKICAgICAgc2VsZi5tb3ZpbmcgPSBtb3ZpbmcKICAgICAgVUlTZWxlY3Rpb25GZWVkYmFja0dlbmVyYXRvcigpLnNlbGVjdGlvbkNoYW5nZWQoKQogICAgfQogIH0KICBwcml2YXRlIGZ1bmMgdXBkYXRlTW92ZSgKICAgIF8gaXRlbTogQ2FudmFzSXRlbSwgXyBkZWx0YTogQ0dTaXplLCBjZWxsOiBDR0Zsb2F0LCByb3c6IENHRmxvYXQsIGdhcDogQ0dGbG9hdAogICkgewogICAgYmVnaW4oaXRlbSwgbW92aW5nOiB0cnVlKQogICAgcmVzaXppbmcgPSBmYWxzZQogICAgdHJhbnNsYXRpb24gPSBkZWx0YQogICAgbGV0IHNvdXJjZSA9IGJhc2UgPz8gY2FudmFzCiAgICBsZXQgb3JpZ2luYWwgPSBzb3VyY2UuaXRlbXMuZmlyc3QgeyAkMC5pZCA9PSBpdGVtLmlkIH0gPz8gaXRlbQogICAgdmFyIHRhcmdldCA9IG9yaWdpbmFsCiAgICB0YXJnZXQueCArPSBJbnQoKGRlbHRhLndpZHRoIC8gKGNlbGwgKyBnYXApKS5yb3VuZGVkKCkpCiAgICB0YXJnZXQueSArPSBJbnQoKGRlbHRhLmhlaWdodCAvIChyb3cgKyBnYXApKS5yb3VuZGVkKCkpCiAgICBkZXN0aW5hdGlvbiA9IHRhcmdldAogICAgcHJldmlldyA9IHNvdXJjZS5wbGFjaW5nKGl0ZW0uaWQsIHg6IHRhcmdldC54LCB5OiB0YXJnZXQueSkKICAgIGludmFsaWQgPSBwcmV2aWV3ID09IG5pbAogIH0KICBwcml2YXRlIGZ1bmMgdXBkYXRlUmVzaXplKAogICAgXyBpdGVtOiBDYW52YXNJdGVtLCBfIGRlbHRhOiBDR1NpemUsIGNlbGw6IENHRmxvYXQsIHJvdzogQ0dGbG9hdCwgZ2FwOiBDR0Zsb2F0CiAgKSB7CiAgICBiZWdpbihpdGVtLCBtb3Zpbmc6IGZhbHNlKQogICAgbGV0IHNvdXJjZSA9IGJhc2UgPz8gY2FudmFzCiAgICBsZXQgb3JpZ2luYWwgPSBzb3VyY2UuaXRlbXMuZmlyc3QgeyAkMC5pZCA9PSBpdGVtLmlkIH0gPz8gaXRlbQogICAgdmFyIHRhcmdldCA9IG9yaWdpbmFsCiAgICB0YXJnZXQudyA9IG1heChpdGVtLmtpbmQubWluVywgb3JpZ2luYWwudyArIEludCgoZGVsdGEud2lkdGggLyAoY2VsbCArIGdhcCkpLnJvdW5kZWQoKSkpCiAgICB0YXJnZXQuaCA9IG1heChpdGVtLmtpbmQubWluSCwgb3JpZ2luYWwuaCArIEludCgoZGVsdGEuaGVpZ2h0IC8gKHJvdyArIGdhcCkpLnJvdW5kZWQoKSkpCiAgICBkZXN0aW5hdGlvbiA9IHRhcmdldAogICAgcHJldmlldyA9IHNvdXJjZS5yZXNpemluZyhpdGVtLmlkLCB3OiB0YXJnZXQudywgaDogdGFyZ2V0LmgpCiAgICBpbnZhbGlkID0gcHJldmlldyA9PSBuaWwKICB9CiAgcHJpdmF0ZSBmdW5jIGZpbmlzaCgpIHsKICAgIGlmIGxldCBuZXh0ID0gcHJldmlldywgbmV4dCAhPSBjYW52YXMgeyBhcHBseShuZXh0KSB9CiAgICBjbGVhcigpCiAgfQogIHByaXZhdGUgZnVuYyBjbGVhcigpIHsKICAgIGJhc2UgPSBuaWwKICAgIHByZXZpZXcgPSBuaWwKICAgIGFjdGl2ZUlEID0gbmlsCiAgICBkZXN0aW5hdGlvbiA9IG5pbAogICAgdHJhbnNsYXRpb24gPSAuemVybwogICAgaW52YWxpZCA9IGZhbHNlCiAgICBtb3ZpbmcgPSBmYWxzZQogIH0KICBwcml2YXRlIGZ1bmMgbW92ZUFjY2Vzc2libGUoXyBpdGVtOiBDYW52YXNJdGVtLCBkeDogSW50LCBkeTogSW50KSB7CiAgICBpZiBsZXQgbmV4dCA9IGNhbnZhcy5wbGFjaW5nKGl0ZW0uaWQsIHg6IGl0ZW0ueCArIGR4LCB5OiBpdGVtLnkgKyBkeSkgeyBhcHBseShuZXh0KSB9CiAgfQp9CgpzdHJ1Y3QgRXhhY3RTaXplVmlldzogVmlldyB7CiAgbGV0IGl0ZW06IENhbnZhc0l0ZW0KICBsZXQgYXBwbHk6IChJbnQsIEludCkgLT4gQm9vbAogIEBFbnZpcm9ubWVudChcLmRpc21pc3MpIHByaXZhdGUgdmFyIGRpc21pc3MKICBAU3RhdGUgcHJpdmF0ZSB2YXIgdyA9IDEKICBAU3RhdGUgcHJpdmF0ZSB2YXIgaCA9IDEKICBAU3RhdGUgcHJpdmF0ZSB2YXIgZXJyb3IgPSBmYWxzZQogIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgUGFuZWwodGl0bGU6IEwxMG4udGV4dCgiQ29udHJvbCBzaXplIikpIHsKICAgICAgRm9ybSB7CiAgICAgICAgU3RlcHBlcihMMTBuLmZvcm1hdCgiV2lkdGg6ICVsZCIsIHcpLCB2YWx1ZTogJHcsIGluOiBpdGVtLmtpbmQubWluVy4uLjYpCiAgICAgICAgICAuYWNjZXNzaWJpbGl0eUlkZW50aWZpZXIoCiAgICAgICAgICAgICJjb250cm9sLXdpZHRoIikKICAgICAgICBTdGVwcGVyKEwxMG4uZm9ybWF0KCJIZWlnaHQ6ICVsZCIsIGgpLCB2YWx1ZTogJGgsIGluOiBpdGVtLmtpbmQubWluSC4uLjI0KQogICAgICAgICAgLmFjY2Vzc2liaWxpdHlJZGVudGlmaWVyKAogICAgICAgICAgICAiY29udHJvbC1oZWlnaHQiKQogICAgICAgIGlmIGVycm9yIHsKICAgICAgICAgIFRleHQoTDEwbi50ZXh0KCJUaGF0IHNpemUgd291bGQgb3ZlcmxhcCBhIGNvbnRyb2wgYWJvdmUgaXQgb3IgZXhjZWVkIHRoZSBncmlkLiIpKQogICAgICAgICAgICAuZm9yZWdyb3VuZFN0eWxlKAogICAgICAgICAgICAgIC5yZWQpCiAgICAgICAgfQogICAgICAgIEJ1dHRvbihMMTBuLnRleHQoIkFwcGx5IHNpemUiKSkgeyBpZiBhcHBseSh3LCBoKSB7IGRpc21pc3MoKSB9IGVsc2UgeyBlcnJvciA9IHRydWUgfSB9CiAgICAgIH0uc2Nyb2xsQ29udGVudEJhY2tncm91bmQoLmhpZGRlbikKICAgIH0ub25BcHBlYXIgewogICAgICB3ID0gaXRlbS53CiAgICAgIGggPSBpdGVtLmgKICAgIH0KICB9Cn0Kc3RydWN0IENvbnRyb2xQaWNrZXI6IFZpZXcgewogIEBCaW5kaW5nIHZhciBwcm9maWxlOiBUVlByb2ZpbGUKICBsZXQgYWRkOiAoQ2FudmFzSXRlbSkgLT4gVm9pZAogIEBFbnZpcm9ubWVudChSZW1vdGVTdG9yZS5zZWxmKSBwcml2YXRlIHZhciBzdG9yZQogIEBFbnZpcm9ubWVudChcLnJlbW90ZVBhbGV0dGUpIHByaXZhdGUgdmFyIHAKICBAU3RhdGUgcHJpdmF0ZSB2YXIgY2F0ZWdvcnkgPSAwCiAgQFN0YXRlIHByaXZhdGUgdmFyIHF1ZXJ5ID0gIiIKICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgIFBhbmVsKHRpdGxlOiBMMTBuLnRleHQoIkFkZCBjb250cm9scyIpKSB7CiAgICAgIFNjcm9sbFZpZXcgewogICAgICAgIFZTdGFjayhzcGFjaW5nOiAxOCkgewogICAgICAgICAgUGlja2VyKEwxMG4udGV4dCgiQ2F0ZWdvcnkiKSwgc2VsZWN0aW9uOiAkY2F0ZWdvcnkpIHsKICAgICAgICAgICAgVGV4dChMMTBuLnRleHQoIldpZGdldHMiKSkudGFnKDApCiAgICAgICAgICAgIFRleHQoTDEwbi50ZXh0KCJCdXR0b25zIikpLnRhZygxKQogICAgICAgICAgICBpZiBzdG9yZS5jYXBzLmFwcHMgeyBUZXh0KEwxMG4udGV4dCgiQXBwcyIpKS50YWcoMikgfQogICAgICAgICAgfS5waWNrZXJTdHlsZSguc2VnbWVudGVkKQogICAgICAgICAgTGF6eVZHcmlkKGNvbHVtbnM6IFtHcmlkSXRlbSguYWRhcHRpdmUobWluaW11bTogMTMwKSwgc3BhY2luZzogMTIpXSwgc3BhY2luZzogMTIpIHsKICAgICAgICAgICAgaWYgY2F0ZWdvcnkgPT0gMCB7CiAgICAgICAgICAgICAgRm9yRWFjaCgKICAgICAgICAgICAgICAgIENhbnZhc0tpbmQuYWxsQ2FzZXMuZmlsdGVyIHsKICAgICAgICAgICAgICAgICAgJDAgIT0gLmtleSAmJiAkMCAhPSAuYXBwCiAgICAgICAgICAgICAgICAgICAgJiYgKHF1ZXJ5LmlzRW1wdHkgfHwgJDAudGl0bGUubG9jYWxpemVkQ2FzZUluc2Vuc2l0aXZlQ29udGFpbnMocXVlcnkpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICkgeyBraW5kIGluCiAgICAgICAgICAgICAgICBsZXQgaXRlbSA9IENhbnZhc0l0ZW0oa2luZDoga2luZCwgeDogMCwgeTogMCkKICAgICAgICAgICAgICAgIGlmIGl0ZW0uc3VwcG9ydGVkKHN0b3JlLmNhcHMsIHByb2ZpbGUuYXBwcykgewogICAgICAgICAgICAgICAgICBjYXJkKGtpbmQudGl0bGUpIHsKICAgICAgICAgICAgICAgICAgICBhZGQoaXRlbSkKICAgICAgICAgICAgICAgICAgfSBjb250ZW50OiB7CiAgICAgICAgICAgICAgICAgICAgRWRpdG9ySXRlbVByZXZpZXcoaXRlbTogaXRlbSkuZnJhbWUoCiAgICAgICAgICAgICAgICAgICAgICB3aWR0aDoga2luZC52ZXJ0aWNhbCA/IDQ4IDogMTAwLAogICAgICAgICAgICAgICAgICAgICAgaGVpZ2h0OiBraW5kID09IC5kcGFkIHx8IGtpbmQgPT0gLnRvdWNoIHx8IGtpbmQudmVydGljYWwgPyAxMDAgOiA3MCkKICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBjYXRlZ29yeSA9PSAxIHsKICAgICAgICAgICAgICBGb3JFYWNoKAogICAgICAgICAgICAgICAgUmVtb3RlQ29tbWFuZC5hbGxDYXNlcy5maWx0ZXIgewogICAgICAgICAgICAgICAgICBzdG9yZS5jYXBzLmNvbW1hbmRzLmNvbnRhaW5zKCQwKQogICAgICAgICAgICAgICAgICAgICYmIChxdWVyeS5pc0VtcHR5IHx8ICQwLnRpdGxlLmxvY2FsaXplZENhc2VJbnNlbnNpdGl2ZUNvbnRhaW5zKHF1ZXJ5KSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICApIHsgYyBpbgogICAgICAgICAgICAgICAgY2FyZChjLnRpdGxlKSB7CiAgICAgICAgICAgICAgICAgIGFkZChDYW52YXNJdGVtKGtpbmQ6IC5rZXksIHg6IDAsIHk6IDAsIGNvbW1hbmQ6IGMpKQogICAgICAgICAgICAgICAgfSBjb250ZW50OiB7CiAgICAgICAgICAgICAgICAgIGlmIGxldCBuID0gUmVtb3RlQ29tbWFuZC5kaWdpdHMuZmlyc3RJbmRleChvZjogYykgewogICAgICAgICAgICAgICAgICAgIFRleHQoU3RyaW5nKG4pKS5mb250KC5sYXJnZVRpdGxlKQogICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6IGMuc3ltYm9sKS5mb250KC5sYXJnZVRpdGxlKQogICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIGNhdGVnb3J5ID09IDIgewogICAgICAgICAgICAgIEZvckVhY2gocHJvZmlsZS5hcHBzKSB7IGFwcCBpbgogICAgICAgICAgICAgICAgY2FyZChhcHAubmFtZSkgewogICAgICAgICAgICAgICAgICBhZGQoQ2FudmFzSXRlbShraW5kOiAuYXBwLCB4OiAwLCB5OiAwLCBhcHA6IGFwcC50YXJnZXQpKQogICAgICAgICAgICAgICAgfSBjb250ZW50OiB7CiAgICAgICAgICAgICAgICAgIFNob3J0Y3V0SWNvblZpZXcoYXBwOiBhcHApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICB9CiAgICAgICAgICBpZiBjYXRlZ29yeSA9PSAyIHsgQXBwc0NvbmZpZ3VyYXRpb24ocHJvZmlsZTogJHByb2ZpbGUpIH0KICAgICAgICB9LnBhZGRpbmcoMTgpCiAgICAgIH0uc2VhcmNoYWJsZSh0ZXh0OiAkcXVlcnksIHByb21wdDogTDEwbi50ZXh0KCJGaW5kIGEgY29udHJvbCIpKQogICAgfQogIH0KICBwcml2YXRlIGZ1bmMgY2FyZDxDb250ZW50OiBWaWV3PigKICAgIF8gdGl0bGU6IFN0cmluZywgYWN0aW9uOiBAZXNjYXBpbmcgKCkgLT4gVm9pZCwgQFZpZXdCdWlsZGVyIGNvbnRlbnQ6ICgpIC0+IENvbnRlbnQKICApIC0+IHNvbWUgVmlldyB7CiAgICBCdXR0b24oYWN0aW9uOiBhY3Rpb24pIHsKICAgICAgVlN0YWNrKHNwYWNpbmc6IDEyKSB7CiAgICAgICAgY29udGVudCgpLmZyYW1lKGhlaWdodDogMTA0KQogICAgICAgIFRleHQodGl0bGUpLmZvbnQoLmNhcHRpb24ud2VpZ2h0KC5tZWRpdW0pKQogICAgICB9LmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHkpLnBhZGRpbmcoMTQpLmJhY2tncm91bmQoCiAgICAgICAgQ29sb3IocmdiOiBwLnJhaXNlZCksIGluOiBSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMjIpKQogICAgfS5idXR0b25TdHlsZSgucGxhaW4pLmFjY2Vzc2liaWxpdHlMYWJlbChMMTBuLmZvcm1hdCgiQWRkICVAIiwgdGl0bGUpKQogIH0KfQo=
+import SwiftUI
+
+private enum EditorPanel: String, Identifiable {
+  case picker, presets, size
+  var id: String { rawValue }
+}
+struct CanvasEditor: View {
+  @State var profile: TVProfile
+  @Environment(RemoteStore.self) private var store
+  @Environment(\.dismiss) private var dismiss
+  @Environment(\.remotePalette) private var p
+  @State private var selected: String?
+  @State private var panel: EditorPanel?
+  @State private var history = [TVProfile]()
+  @State private var resizing = false
+  private var canvas: RemoteCanvas { profile.canvas ?? RemoteCanvas() }
+  private var selectedItem: CanvasItem? { canvas.items.first { $0.id == selected } }
+  var body: some View {
+    NavigationStack {
+      VStack(spacing: 0) {
+        HStack {
+          Text(L10n.text("Drag to move · tap for options")).font(.caption).foregroundStyle(
+            Color(rgb: p.muted))
+          Spacer(minLength: 4)
+          Button {
+            if let previous = history.popLast() {
+              profile = previous
+              selected = nil
+              resizing = false
+            }
+          } label: {
+            Image(systemName: "arrow.uturn.backward").frame(width: 44, height: 44)
+          }.disabled(history.isEmpty).accessibilityLabel(L10n.text("Undo layout change"))
+          Button(L10n.text("Presets")) { panel = .presets }
+        }.padding(.horizontal, 16)
+        EditorDragBoard(
+          canvas: canvas, apps: profile.apps, selected: $selected, resizing: $resizing,
+          apply: commit)
+        // Selection changes content, never the viewport height or the grid's touch coordinates.
+        HStack(spacing: 8) {
+          Button {
+            panel = .picker
+          } label: {
+            if selectedItem == nil {
+              Label(L10n.text("Add controls"), systemImage: "plus")
+            } else {
+              Image(systemName: "plus").frame(width: 44, height: 44)
+            }
+          }.accessibilityLabel(L10n.text("Add controls"))
+          ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+              if let item = selectedItem {
+                Button(
+                  resizing ? L10n.text("Move") : L10n.text("Resize"),
+                  systemImage: resizing ? "move.3d" : "arrow.up.left.and.arrow.down.right"
+                ) { resizing.toggle() }
+                Button("\(item.w) × \(item.h)") { panel = .size }
+                if !item.kind.keys.isEmpty {
+                  Button(L10n.text("Split")) {
+                    if let next = canvas.splitting(item.id) {
+                      commit(next)
+                      resizing = false
+                    }
+                  }
+                }
+                if canvas.joining(item.id) != nil {
+                  Button(L10n.text("Join")) {
+                    if let next = canvas.joining(item.id) {
+                      commit(next)
+                      resizing = false
+                    }
+                  }
+                }
+                Button(L10n.text("Remove"), systemImage: "trash", role: .destructive) {
+                  commit(
+                    RemoteCanvas(items: canvas.items.filter { $0.id != item.id })
+                      .removingEmptyRows())
+                  selected = nil
+                  resizing = false
+                }
+              } else if canvas.emptyRows > 0 {
+                Button(L10n.text("Remove empty rows")) { commit(canvas.removingEmptyRows()) }.font(
+                  .caption)
+              }
+            }.buttonStyle(.bordered).controlSize(.small)
+          }
+        }.frame(height: 56).padding(.horizontal, 16).background(Color(rgb: p.background))
+      }.background(Color(rgb: p.background)).navigationTitle(L10n.text("Customize remote"))
+        .navigationBarTitleDisplayMode(.inline).toolbar {
+          ToolbarItem(placement: .topBarLeading) { Button(L10n.text("Cancel")) { dismiss() } }
+          ToolbarItem(placement: .topBarTrailing) {
+            Button(L10n.text("Done")) {
+              store.saveProfile(profile)
+              dismiss()
+            }.fontWeight(.semibold)
+          }
+        }
+    }
+    .onAppear { if profile.canvas == nil { profile.canvas = store.canvas } }
+    .sheet(item: $panel) { panel in
+      switch panel {
+      case .presets:
+        PresetsView(profile: profile) { next in
+          history.append(profile)
+          profile = next
+          selected = nil
+          resizing = false
+        }
+      case .picker:
+        ControlPicker(profile: $profile) { item in
+          if let next = canvas.adding(item) {
+            commit(next)
+            selected = item.id
+          } else {
+            store.message = L10n.text(
+              "There’s no room for that control. Remove or resize an item first.")
+          }
+        }
+      case .size:
+        if let item = selectedItem {
+          ExactSizeView(item: item) { w, h in
+            if let next = canvas.resizing(item.id, w: w, h: h) {
+              commit(next)
+              return true
+            }
+            return false
+          }
+        }
+      }
+    }
+  }
+  private func commit(_ next: RemoteCanvas) {
+    guard next.valid else { return }
+    history.append(profile)
+    if history.count > 30 { history.removeFirst() }
+    profile.canvas = next
+  }
+}
+
+private struct BoardTopKey: PreferenceKey {
+  static var defaultValue: CGFloat = 0
+  static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) { value = nextValue() }
+}
+
+/// Pure editing surface: direct drags have no dependency on a selected TV or command sender.
+private struct EditorDragBoard: View {
+  let canvas: RemoteCanvas
+  let apps: [AppShortcut]
+  @Binding var selected: String?
+  @Binding var resizing: Bool
+  let apply: (RemoteCanvas) -> Void
+  @Environment(\.remotePalette) private var p
+  @Environment(\.scenePhase) private var phase
+  @GestureState private var contact = false
+  @State private var base: RemoteCanvas?
+  @State private var preview: RemoteCanvas?
+  @State private var activeID: String?
+  @State private var moving = false
+  @State private var translation: CGSize = .zero
+  @State private var destination: CanvasItem?
+  @State private var invalid = false
+  @State private var boardTop: CGFloat = 0
+  @State private var lastScroll = Date.distantPast
+  private var shown: RemoteCanvas { preview ?? canvas }
+  var body: some View {
+    GeometryReader { geometry in
+      let gap: CGFloat = 8
+      let cell = (geometry.size.width - 32 - 5 * gap) / 6
+      let row: CGFloat = 66
+      let rows = min(24, max(6, shown.rows + 2))
+      ScrollViewReader { scroll in
+        ScrollView {
+          ZStack(alignment: .topLeading) {
+            ForEach(0..<rows, id: \.self) { y in
+              ForEach(0..<6, id: \.self) { x in
+                Button {
+                  if let selected, let next = canvas.placing(selected, x: x, y: y) { apply(next) }
+                } label: {
+                  RoundedRectangle(cornerRadius: 10).stroke(
+                    Color(rgb: p.outline).opacity(0.18),
+                    style: StrokeStyle(lineWidth: 1, dash: [3, 4])
+                  ).frame(width: cell, height: row)
+                }.offset(x: CGFloat(x) * (cell + gap), y: CGFloat(y) * (row + gap))
+                  .accessibilityLabel(L10n.format("Grid column %ld, row %ld", x + 1, y + 1))
+              }
+            }
+            if let destination {
+              RoundedRectangle(cornerRadius: 22)
+                .fill(Color(rgb: invalid ? 0xFFB4AB : p.accent).opacity(0.12))
+                .overlay(
+                  RoundedRectangle(cornerRadius: 22).stroke(
+                    Color(rgb: invalid ? 0xFFB4AB : p.accent),
+                    style: StrokeStyle(lineWidth: 2, dash: invalid ? [5, 4] : []))
+                )
+                .overlay(alignment: .topTrailing) {
+                  Image(systemName: invalid ? "xmark.circle.fill" : "checkmark.circle.fill")
+                    .padding(5).foregroundStyle(Color(rgb: invalid ? 0xFFB4AB : p.accent))
+                }
+                .frame(
+                  width: CGFloat(destination.w) * (cell + gap) - gap,
+                  height: CGFloat(destination.h) * (row + gap) - gap
+                )
+                .offset(
+                  x: CGFloat(destination.x) * (cell + gap), y: CGFloat(destination.y) * (row + gap)
+                )
+                .allowsHitTesting(false)
+            }
+            // Stable source items keep the recognizer attached while neighbors preview new positions.
+            ForEach(canvas.items) { original in
+              itemView(
+                for: original, cell: cell, row: row, gap: gap, rows: rows, geometry: geometry,
+                scroll: scroll)
+            }
+          }.frame(
+            width: geometry.size.width - 32, height: CGFloat(rows) * (row + gap),
+            alignment: .topLeading
+          )
+          .coordinateSpace(name: "editor-board")
+          .background(
+            GeometryReader { board in
+              Color.clear.preference(
+                key: BoardTopKey.self, value: board.frame(in: .named("editor-viewport")).minY)
+            }
+          )
+          .padding(.horizontal, 16)
+          Color.clear.frame(height: 1).id("editor-bottom")
+        }.scrollIndicators(.hidden).coordinateSpace(name: "editor-viewport")
+          .onPreferenceChange(BoardTopKey.self) { boardTop = $0 }
+          .scrollDisabled(base != nil)
+      }
+    }
+    .onChange(of: contact) { _, active in if !active && base != nil { clear() } }
+    .onChange(of: phase) { _, value in if value != .active { clear() } }
+    .onDisappear { clear() }
+  }
+  private func itemView(
+    for original: CanvasItem, cell: CGFloat, row: CGFloat, gap: CGFloat, rows: Int,
+    geometry: GeometryProxy, scroll: ScrollViewProxy
+  ) -> some View {
+    let visual = shown.items.first { $0.id == original.id } ?? original
+    let floating = activeID == original.id && moving
+    let origin = floating ? original : visual
+    let app = apps.first { $0.target == original.app }
+    return EditorItemPreview(item: visual, app: app)
+                .frame(
+                  width: CGFloat(visual.w) * (cell + gap) - gap,
+                  height: CGFloat(visual.h) * (row + gap) - gap
+                )
+                .background(
+                  Color(rgb: p.background).opacity(floating ? 0.9 : 0),
+                  in: RoundedRectangle(cornerRadius: 22)
+                )
+                .overlay(
+                  RoundedRectangle(cornerRadius: 22).stroke(
+                    original.id == selected ? Color(rgb: invalid ? 0xFFB4AB : p.accent) : .clear,
+                    lineWidth: 2)
+                )
+                .overlay(alignment: .bottomTrailing) {
+                  if original.id == selected && resizing {
+                    Image(systemName: "arrow.down.right").font(.headline).foregroundStyle(
+                      Color(rgb: p.background)
+                    ).frame(width: 40, height: 40).background(Color(rgb: p.accent), in: Circle())
+                      .offset(x: 3, y: 3)
+                      .highPriorityGesture(
+                        DragGesture(minimumDistance: 1, coordinateSpace: .named("editor-board"))
+                          .updating($contact) { _, state, _ in state = true }
+                          .onChanged { value in
+                            updateResize(
+                              original, value.translation, cell: cell, row: row, gap: gap)
+                          }
+                          .onEnded { value in
+                            updateResize(
+                              original, value.translation, cell: cell, row: row, gap: gap)
+                            finish()
+                          }
+                      )
+                      .accessibilityLabel(
+                        L10n.format("Resize %@", original.command?.title ?? original.kind.title))
+                  }
+                }
+                .contentShape(Rectangle())
+                .onTapGesture {
+                  guard base == nil else { return }
+                  selected = original.id
+                  resizing = false
+                }
+                .highPriorityGesture(
+                  DragGesture(minimumDistance: 4, coordinateSpace: .named("editor-board"))
+                    .updating($contact) { _, state, _ in state = true }
+                    .onChanged { value in
+                      updateMove(original, value.translation, cell: cell, row: row, gap: gap)
+                      if let destination, value.location.y + boardTop > geometry.size.height - 48,
+                        destination.y + destination.h >= rows - 2,
+                        Date().timeIntervalSince(lastScroll) > 0.2
+                      {
+                        lastScroll = Date()
+                        withAnimation(.easeOut(duration: 0.15)) {
+                          scroll.scrollTo("editor-bottom", anchor: .bottom)
+                        }
+                      }
+                    }
+                    .onEnded { value in
+                      updateMove(original, value.translation, cell: cell, row: row, gap: gap)
+                      finish()
+                    },
+                  including: resizing && selected == original.id ? .subviews : .all
+                )
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(
+                  L10n.format(
+                    "%@, column %ld, row %ld",
+                    apps.first { $0.target == original.app }?.name ?? original.command?.title
+                      ?? original.kind.title, visual.x + 1, visual.y + 1)
+                )
+                .accessibilityAddTraits(.isButton)
+                .accessibilityAction {
+                  selected = original.id
+                  resizing = false
+                }
+                .accessibilityAction(named: L10n.text("Move down")) {
+                  moveAccessible(original, dx: 0, dy: 1)
+                }
+                .accessibilityAction(named: L10n.text("Move up")) {
+                  moveAccessible(original, dx: 0, dy: -1)
+                }
+                .accessibilityAction(named: L10n.text("Move left")) {
+                  moveAccessible(original, dx: -1, dy: 0)
+                }
+                .accessibilityAction(named: L10n.text("Move right")) {
+                  moveAccessible(original, dx: 1, dy: 0)
+                }
+                .offset(
+                  x: CGFloat(origin.x) * (cell + gap) + (floating ? translation.width : 0),
+                  y: CGFloat(origin.y) * (row + gap) + (floating ? translation.height : 0)
+                )
+                .shadow(
+                  color: .black.opacity(floating ? 0.24 : 0), radius: floating ? 12 : 0,
+                  y: floating ? 6 : 0
+                )
+                .zIndex(floating ? 2 : 1)
+  }
+
+  private func begin(_ item: CanvasItem, moving: Bool) {
+    if base == nil {
+      base = canvas
+      activeID = item.id
+      selected = item.id
+      self.moving = moving
+      UISelectionFeedbackGenerator().selectionChanged()
+    }
+  }
+  private func updateMove(
+    _ item: CanvasItem, _ delta: CGSize, cell: CGFloat, row: CGFloat, gap: CGFloat
+  ) {
+    begin(item, moving: true)
+    resizing = false
+    translation = delta
+    let source = base ?? canvas
+    let original = source.items.first { $0.id == item.id } ?? item
+    var target = original
+    target.x += Int((delta.width / (cell + gap)).rounded())
+    target.y += Int((delta.height / (row + gap)).rounded())
+    destination = target
+    preview = source.placing(item.id, x: target.x, y: target.y)
+    invalid = preview == nil
+  }
+  private func updateResize(
+    _ item: CanvasItem, _ delta: CGSize, cell: CGFloat, row: CGFloat, gap: CGFloat
+  ) {
+    begin(item, moving: false)
+    let source = base ?? canvas
+    let original = source.items.first { $0.id == item.id } ?? item
+    var target = original
+    target.w = max(item.kind.minW, original.w + Int((delta.width / (cell + gap)).rounded()))
+    target.h = max(item.kind.minH, original.h + Int((delta.height / (row + gap)).rounded()))
+    destination = target
+    preview = source.resizing(item.id, w: target.w, h: target.h)
+    invalid = preview == nil
+  }
+  private func finish() {
+    if let next = preview, next != canvas { apply(next) }
+    clear()
+  }
+  private func clear() {
+    base = nil
+    preview = nil
+    activeID = nil
+    destination = nil
+    translation = .zero
+    invalid = false
+    moving = false
+  }
+  private func moveAccessible(_ item: CanvasItem, dx: Int, dy: Int) {
+    if let next = canvas.placing(item.id, x: item.x + dx, y: item.y + dy) { apply(next) }
+  }
+}
+
+struct ExactSizeView: View {
+  let item: CanvasItem
+  let apply: (Int, Int) -> Bool
+  @Environment(\.dismiss) private var dismiss
+  @State private var w = 1
+  @State private var h = 1
+  @State private var error = false
+  var body: some View {
+    Panel(title: L10n.text("Control size")) {
+      Form {
+        Stepper(L10n.format("Width: %ld", w), value: $w, in: item.kind.minW...6)
+          .accessibilityIdentifier(
+            "control-width")
+        Stepper(L10n.format("Height: %ld", h), value: $h, in: item.kind.minH...24)
+          .accessibilityIdentifier(
+            "control-height")
+        if error {
+          Text(L10n.text("That size would overlap a control above it or exceed the grid."))
+            .foregroundStyle(
+              .red)
+        }
+        Button(L10n.text("Apply size")) { if apply(w, h) { dismiss() } else { error = true } }
+      }.scrollContentBackground(.hidden)
+    }.onAppear {
+      w = item.w
+      h = item.h
+    }
+  }
+}
+struct ControlPicker: View {
+  @Binding var profile: TVProfile
+  let add: (CanvasItem) -> Void
+  @Environment(RemoteStore.self) private var store
+  @Environment(\.remotePalette) private var p
+  @State private var category = 0
+  @State private var query = ""
+  var body: some View {
+    Panel(title: L10n.text("Add controls")) {
+      ScrollView {
+        VStack(spacing: 18) {
+          Picker(L10n.text("Category"), selection: $category) {
+            Text(L10n.text("Widgets")).tag(0)
+            Text(L10n.text("Buttons")).tag(1)
+            if store.caps.apps { Text(L10n.text("Apps")).tag(2) }
+          }.pickerStyle(.segmented)
+          LazyVGrid(columns: [GridItem(.adaptive(minimum: 130), spacing: 12)], spacing: 12) {
+            if category == 0 {
+              ForEach(
+                CanvasKind.allCases.filter {
+                  $0 != .key && $0 != .app
+                    && (query.isEmpty || $0.title.localizedCaseInsensitiveContains(query))
+                }
+              ) { kind in
+                let item = CanvasItem(kind: kind, x: 0, y: 0)
+                if item.supported(store.caps, profile.apps) {
+                  card(kind.title) {
+                    add(item)
+                  } content: {
+                    EditorItemPreview(item: item).frame(
+                      width: kind.vertical ? 48 : 100,
+                      height: kind == .dpad || kind == .touch || kind.vertical ? 100 : 70)
+                  }
+                }
+              }
+            }
+            if category == 1 {
+              ForEach(
+                RemoteCommand.allCases.filter {
+                  store.caps.commands.contains($0)
+                    && (query.isEmpty || $0.title.localizedCaseInsensitiveContains(query))
+                }
+              ) { c in
+                card(c.title) {
+                  add(CanvasItem(kind: .key, x: 0, y: 0, command: c))
+                } content: {
+                  if let n = RemoteCommand.digits.firstIndex(of: c) {
+                    Text(String(n)).font(.largeTitle)
+                  } else {
+                    Image(systemName: c.symbol).font(.largeTitle)
+                  }
+                }
+              }
+            }
+            if category == 2 {
+              ForEach(profile.apps) { app in
+                card(app.name) {
+                  add(CanvasItem(kind: .app, x: 0, y: 0, app: app.target))
+                } content: {
+                  ShortcutIconView(app: app)
+                }
+              }
+            }
+          }
+          if category == 2 { AppsConfiguration(profile: $profile) }
+        }.padding(18)
+      }.searchable(text: $query, prompt: L10n.text("Find a control"))
+    }
+  }
+  private func card<Content: View>(
+    _ title: String, action: @escaping () -> Void, @ViewBuilder content: () -> Content
+  ) -> some View {
+    Button(action: action) {
+      VStack(spacing: 12) {
+        content().frame(height: 104)
+        Text(title).font(.caption.weight(.medium))
+      }.frame(maxWidth: .infinity).padding(14).background(
+        Color(rgb: p.raised), in: RoundedRectangle(cornerRadius: 22))
+    }.buttonStyle(.plain).accessibilityLabel(L10n.format("Add %@", title))
+  }
+}
