@@ -1,0 +1,48 @@
+name: Build iOS IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build iOS app (unsigned)
+        run: |
+          xcodebuild -project ios/OpenTVRemote.xcodeproj \
+            -scheme OpenTVRemote \
+            -sdk iphoneos \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package IPA
+        run: |
+          APP_PATH=$(find DerivedData/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          test -n "$APP_PATH"
+          ls -la "$APP_PATH"
+          rm -rf Payload OpenTV-Remote.ipa
+          mkdir Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r OpenTV-Remote.ipa Payload
+          ls -lh OpenTV-Remote.ipa
+          unzip -l OpenTV-Remote.ipa | head -20
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenTV-Remote-ipa
+          path: OpenTV-Remote.ipa
+          if-no-files-found: error
