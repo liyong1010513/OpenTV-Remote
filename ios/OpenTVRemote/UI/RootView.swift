@@ -1,20 +1,20 @@
 import SwiftUI
 
 struct RootView: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.scenePhase) private var scenePhase
+  @State private var previousPhase: ScenePhase = .active
   var body: some View {
-    @Bindable var store = store
     Group { if store.selected != nil { RemoteScreen() } else { DevicesView() } }
       .id(store.language)
       .environment(\.locale, store.language.locale)
       .environment(\.remotePalette, store.palette).tint(Color(rgb: store.palette.accent))
       .preferredColorScheme(.dark)
       .sheet(item: $store.sheet) { sheet in
-        SheetRouter(sheet: sheet).id(store.language).environment(store)
+        SheetRouter(sheet: sheet).id(store.language).environmentObject(store)
           .environment(\.locale, store.language.locale).environment(\.remotePalette, store.palette)
           .tint(Color(rgb: store.palette.accent))
-          .presentationBackground(Color(rgb: store.palette.background)).preferredColorScheme(.dark)
+          .sheetPresentationBackground(Color(rgb: store.palette.background)).preferredColorScheme(.dark)
       }
       .alert(
         "OpenTV-Remote",
@@ -28,24 +28,25 @@ struct RootView: View {
         store.monitorNetwork()
         store.launchLast()
       }
-      .onChange(of: store.sheet != nil) { _, presented in
+      .onChange(of: store.sheet != nil) { presented in
         if presented { store.stopHold() }
       }
-      .onChange(of: scenePhase) { old, value in
+      .onChange(of: scenePhase) { value in
         if value != .active {
           store.stopHold()
           store.cancelKeyboardForLifecycle()
         }
         if value == .background {
           store.setActive(false)
-        } else if value == .active && old == .background {
+        } else if value == .active && previousPhase == .background {
           store.setActive(true)
         }
+        previousPhase = value
       }
   }
 }
 struct RemoteScreen: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   @State private var code = ""
   @State private var pairing = false
@@ -115,14 +116,16 @@ struct RemoteScreen: View {
       }
       if store.connection.phase == .ready {
         if store.canvas.items.isEmpty {
-          ContentUnavailableView {
-            Label(L10n.text("Make it yours"), systemImage: "slider.horizontal.3")
-          } description: {
-            Text(L10n.text("Add the controls you use most."))
-          } actions: {
+          VStack(spacing: 12) {
+            Image(systemName: "slider.horizontal.3").font(.system(size: 44, weight: .light))
+              .foregroundStyle(Color(rgb: p.accent))
+            Text(L10n.text("Make it yours")).font(.title2.weight(.semibold))
+            Text(L10n.text("Add the controls you use most.")).foregroundStyle(
+              Color(rgb: p.muted)
+            ).multilineTextAlignment(.center)
             Button(L10n.text("Add controls")) { store.sheet = .editor }.buttonStyle(
               .borderedProminent)
-          }
+          }.frame(maxWidth: .infinity).padding(.vertical, 40)
         } else {
           RemoteCanvasView(canvas: store.canvas).padding(.horizontal, 14)
         }
@@ -235,7 +238,7 @@ extension String {
 
 struct SheetRouter: View {
   let sheet: RemoteSheet
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   var body: some View {
     switch sheet {
     case .devices: Panel(title: L10n.text("Your TVs")) { DevicesView() }

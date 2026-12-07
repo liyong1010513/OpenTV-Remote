@@ -1,15 +1,14 @@
+import Combine
 import Darwin
 import Foundation
 import Network
-import Observation
 
-@MainActor @Observable
-final class TVDiscovery: NSObject, @preconcurrency NetServiceBrowserDelegate,
-  @preconcurrency NetServiceDelegate
+@MainActor final class TVDiscovery: NSObject, ObservableObject,
+  @preconcurrency NetServiceBrowserDelegate, @preconcurrency NetServiceDelegate
 {
-  var devices = [TVDevice]()
-  var scanning = false
-  var issue: String?
+  @Published var devices = [TVDevice]()
+  @Published var scanning = false
+  @Published var issue: String?
   private var browsers = [NetServiceBrowser]()
   private var services = [NetService]()
   private var scanTask: Task<Void, Never>?

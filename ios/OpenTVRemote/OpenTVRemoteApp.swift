@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main struct OpenTVRemoteApp: App {
-  @State private var store: RemoteStore
+  @StateObject private var store: RemoteStore
   init() {
     var defaults = UserDefaults.standard
     #if DEBUG
@@ -13,7 +13,7 @@ import SwiftUI
         defaults = UserDefaults(suiteName: suite)!
       }
     #endif
-    _store = State(initialValue: RemoteStore(defaults: defaults))
+    _store = StateObject(wrappedValue: RemoteStore(defaults: defaults))
   }
-  var body: some Scene { WindowGroup { RootView().environment(store) } }
+  var body: some Scene { WindowGroup { RootView().environmentObject(store) } }
 }

@@ -3,7 +3,7 @@ import SwiftUI
 struct PresetsView: View {
   let profile: TVProfile
   let apply: (TVProfile) -> Void
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.dismiss) private var dismiss
   @Environment(\.remotePalette) private var p
   @State private var chosen: CanvasTemplate?
@@ -12,7 +12,6 @@ struct PresetsView: View {
   @State private var naming = false
   @State private var deleting: SavedPreset?
   var body: some View {
-    @Bindable var store = store
     NavigationStack {
       ScrollView {
         VStack(alignment: .leading, spacing: 22) {

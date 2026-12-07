@@ -1,5 +1,5 @@
+import Combine
 import Network
-import Observation
 import SwiftUI
 
 struct TVProfile: Codable {
@@ -9,24 +9,25 @@ struct TVProfile: Codable {
   var tvApp: String?
   var hideTV = false
 }
-@MainActor @Observable final class RemoteStore {
-  var devices: [TVDevice]
-  var selected: TVDevice?
-  var connection = ConnectionState()
-  var profiles: [String: TVProfile]
-  var presets: [SavedPreset]
-  var accent: String { didSet { defaults.set(accent, forKey: "accent") } }
-  var hand: HandPreference { didSet { defaults.set(hand.rawValue, forKey: "hand") } }
-  var autoKeyboard: Bool { didSet { defaults.set(autoKeyboard, forKey: "auto-keyboard") } }
-  var language: AppLanguage {
+@MainActor final class RemoteStore: ObservableObject {
+  @Published var devices: [TVDevice]
+  @Published var selected: TVDevice?
+  @Published var connection = ConnectionState()
+  @Published var profiles: [String: TVProfile]
+  @Published var presets: [SavedPreset]
+  @Published var accent: String { didSet { defaults.set(accent, forKey: "accent") } }
+  @Published var hand: HandPreference { didSet { defaults.set(hand.rawValue, forKey: "hand") } }
+  @Published var autoKeyboard: Bool { didSet { defaults.set(autoKeyboard, forKey: "auto-keyboard") } }
+  @Published var language: AppLanguage {
     didSet {
       language.save(to: defaults)
       L10n.language = language
     }
   }
-  var message: String?
-  var sheet: RemoteSheet?
+  @Published var message: String?
+  @Published var sheet: RemoteSheet?
   let discovery = TVDiscovery()
+  private var cancellables = Set<AnyCancellable>()
   private let defaults: UserDefaults
   private var provider: RemoteProvider?
   private var connectTask: Task<Void, Never>?
@@ -69,6 +70,8 @@ struct TVProfile: Codable {
     }
     SecureStore.removeRetiredReceiverCredentials()
     if !retired.isEmpty { persist() }
+    discovery.objectWillChange.sink { [weak self] _ in self?.objectWillChange.send() }
+      .store(in: &cancellables)
   }
   func persist() {
     defaults.set(try? JSONEncoder().encode(devices), forKey: "devices")

@@ -6,7 +6,7 @@ struct CommandKey: View {
   var prominent = false
   var transparent = false
   var enabled = true
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   @State private var pressed = false
   @GestureState private var contact = false
@@ -45,7 +45,7 @@ struct CommandKey: View {
       .background {
         GeometryReader { geometry in
           Color.clear.onAppear { keySize = geometry.size }
-            .onChange(of: geometry.size) { _, size in keySize = size }
+            .onChange(of: geometry.size) { size in keySize = size }
         }
       }
       .simultaneousGesture(
@@ -69,13 +69,13 @@ struct CommandKey: View {
           pressContact.reset()
         }
       )
-      .onChange(of: contact) { _, active in
+      .onChange(of: contact) { active in
         if !active {
           cancelPress()
           pressContact.reset()
         }
       }
-      .onChange(of: enabled) { _, active in
+      .onChange(of: enabled) { active in
         if !active { cancelPress() }
       }
       .onDisappear {
@@ -135,7 +135,7 @@ struct Rocker: View {
   }
 }
 struct TouchSurface: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   @State private var position: CGPoint?
   @State private var anchor: CGSize = .zero
@@ -199,7 +199,7 @@ struct TouchSurface: View {
   }
 }
 struct NumberPad: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   var body: some View {
     VStack(spacing: 6) {
       ForEach(0..<3, id: \.self) { row in
@@ -221,7 +221,7 @@ struct NumberPad: View {
 }
 struct CanvasControl: View {
   let item: CanvasItem
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   var body: some View {
     switch item.kind {
@@ -275,7 +275,7 @@ struct CanvasControl: View {
 }
 struct RemoteCanvasView: View {
   let canvas: RemoteCanvas
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   var body: some View {
     GeometryReader { g in
       let gap: CGFloat = 8

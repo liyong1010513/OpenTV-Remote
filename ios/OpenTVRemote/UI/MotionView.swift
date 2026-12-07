@@ -1,11 +1,10 @@
 import CoreMotion
-import Observation
 import SwiftUI
 
-@MainActor @Observable final class MotionSession {
-  var active = false
-  var available = false
-  var sensitivity = 1.0
+@MainActor final class MotionSession: ObservableObject {
+  @Published var active = false
+  @Published var available = false
+  @Published var sensitivity = 1.0
   private let motion = CMMotionManager()
   private var accumulatedX = 0.0
   private var accumulatedY = 0.0
@@ -63,12 +62,11 @@ import SwiftUI
   }
 }
 struct MotionView: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   @Environment(\.scenePhase) private var phase
-  @State private var motion = MotionSession()
+  @StateObject private var motion = MotionSession()
   var body: some View {
-    @Bindable var motion = motion
     Panel(title: L10n.text("Motion remote")) {
       VStack(spacing: 26) {
         Image(systemName: "move.3d").font(.system(size: 55, weight: .ultraLight)).foregroundStyle(
@@ -111,10 +109,10 @@ struct MotionView: View {
         }
         Spacer()
       }.padding(26)
-    }.onDisappear { motion.stop() }.onChange(of: phase) { _, value in
+    }.onDisappear { motion.stop() }.onChange(of: phase) { value in
       if value != .active { motion.stop() }
-    }.onChange(of: store.connection.phase) { _, value in if value != .ready { motion.stop() } }
-      .onChange(of: store.selected?.id) { _, _ in motion.stop() }
-      .onChange(of: store.caps) { _, _ in motion.stop() }
+    }.onChange(of: store.connection.phase) { value in if value != .ready { motion.stop() } }
+      .onChange(of: store.selected?.id) { _ in motion.stop() }
+      .onChange(of: store.caps) { _ in motion.stop() }
   }
 }

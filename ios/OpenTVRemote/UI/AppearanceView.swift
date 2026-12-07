@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct AppearanceView: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.dismiss) private var dismiss
   @State private var hex = "D5F69A"
   @State private var custom = Color(rgb: 0xD5F69A)
@@ -51,7 +51,7 @@ struct AppearanceView: View {
           ColorPicker(L10n.text("Custom color"), selection: $custom, supportsOpacity: false)
             .padding(16)
             .background(Color(rgb: preview.surface), in: RoundedRectangle(cornerRadius: 18))
-            .onChange(of: custom) { _, color in
+            .onChange(of: custom) { color in
               var r: CGFloat = 0
               var g: CGFloat = 0
               var b: CGFloat = 0
@@ -88,7 +88,7 @@ struct AppearanceView: View {
 }
 
 struct LanguageView: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   var body: some View {
     Panel(title: L10n.text("Language")) {

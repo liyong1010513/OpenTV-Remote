@@ -76,6 +76,17 @@ struct Panel<Content: View>: View {
   }
 }
 extension View {
+  @ViewBuilder
+  func sheetPresentationBackground(_ color: Color) -> some View {
+    if #available(iOS 16.4, *) {
+      presentationBackground(color)
+    } else {
+      self
+    }
+  }
+}
+
+extension View {
   func remoteCard() -> some View {
     padding(16).background(Color(rgb: 0x1F2723), in: RoundedRectangle(cornerRadius: 24))
   }

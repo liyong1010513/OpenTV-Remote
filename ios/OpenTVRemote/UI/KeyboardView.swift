@@ -2,7 +2,7 @@ import SwiftUI
 import UIKit
 
 struct KeyboardView: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   @Environment(\.scenePhase) private var scenePhase
   @State private var manual = IMETextValue(text: "", start: 0, end: 0)
@@ -157,12 +157,12 @@ struct KeyboardView: View {
         owner = store.keyboardConnection
         sessionOwner = keyboard?.session
       }
-      .onChange(of: keyboard?.session) { _, session in
+      .onChange(of: keyboard?.session) { session in
         clearManual()
         sessionOwner = session
       }
-      .onChange(of: store.connection.phase) { _, phase in if phase != .ready { clearManual() } }
-      .onChange(of: scenePhase) { _, phase in if phase != .active { clearManual() } }
+      .onChange(of: store.connection.phase) { phase in if phase != .ready { clearManual() } }
+      .onChange(of: scenePhase) { phase in if phase != .active { clearManual() } }
       .onDisappear {
         clearManual()
         if let owner { store.stopKeyboardSync(session: sessionOwner, connection: owner) }

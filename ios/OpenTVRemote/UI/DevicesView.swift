@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct DevicesView: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   @State private var ip = ""
   @State private var manual = false
@@ -105,7 +105,7 @@ struct DevicesView: View {
     }.scrollDismissesKeyboard(.interactively).background(Color(rgb: p.background)).foregroundStyle(
       Color(rgb: p.text)
     )
-    .onChange(of: store.discovery.devices) { _, _ in store.refreshAddresses() }
+    .onChange(of: store.discovery.devices) { _ in store.refreshAddresses() }
     .alert(
       L10n.text("Couldn’t connect"),
       isPresented: Binding(get: { error != nil }, set: { if !$0 { error = nil } })

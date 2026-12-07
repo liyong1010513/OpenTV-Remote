@@ -6,7 +6,7 @@ private enum EditorPanel: String, Identifiable {
 }
 struct CanvasEditor: View {
   @State var profile: TVProfile
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.dismiss) private var dismiss
   @Environment(\.remotePalette) private var p
   @State private var selected: String?
@@ -229,8 +229,8 @@ private struct EditorDragBoard: View {
           .scrollDisabled(base != nil)
       }
     }
-    .onChange(of: contact) { _, active in if !active && base != nil { clear() } }
-    .onChange(of: phase) { _, value in if value != .active { clear() } }
+    .onChange(of: contact) { active in if !active && base != nil { clear() } }
+    .onChange(of: phase) { value in if value != .active { clear() } }
     .onDisappear { clear() }
   }
   private func itemView(
@@ -427,7 +427,7 @@ struct ExactSizeView: View {
 struct ControlPicker: View {
   @Binding var profile: TVProfile
   let add: (CanvasItem) -> Void
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.remotePalette) private var p
   @State private var category = 0
   @State private var query = ""

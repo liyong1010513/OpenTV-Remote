@@ -2,7 +2,7 @@ import SwiftUI
 
 struct AppsSheet: View {
   @State var profile: TVProfile
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.dismiss) private var dismiss
   var body: some View {
     NavigationStack {
@@ -118,7 +118,7 @@ struct AppsConfiguration: View {
 }
 struct TVSetupView: View {
   @State var profile: TVProfile
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   @Environment(\.dismiss) private var dismiss
   var body: some View {
     NavigationStack {
@@ -169,9 +169,8 @@ struct TVSetupView: View {
   }
 }
 struct AboutView: View {
-  @Environment(RemoteStore.self) private var store
+  @EnvironmentObject private var store: RemoteStore
   var body: some View {
-    @Bindable var store = store
     Panel(title: L10n.text("About OpenTV-Remote")) {
       Form {
         Section {
