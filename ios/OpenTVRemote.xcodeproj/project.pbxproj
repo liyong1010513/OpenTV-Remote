@@ -22,6 +22,7 @@
 		4C170F5FF69741B32126E7E1 /* OpenTVRemote/UI/Editor/CanvasPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A2EAEFF3DF54539CE25210A /* OpenTVRemote/UI/Editor/CanvasPreview.swift */; };
 		62BAFA48150F093A3F2FE92F /* OpenTVRemote/UI/AppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F42CBAADFC3C216BB2BAD407 /* OpenTVRemote/UI/AppsView.swift */; };
 		67D2DA95E99E32C094D09E62 /* OpenTVRemote/Resources/ru.lproj in Resources */ = {isa = PBXBuildFile; fileRef = F95CA865946E1EC2DCB16429 /* OpenTVRemote/Resources/ru.lproj */; };
+		E13B064B20164289BA6E03C7 /* OpenTVRemote/Resources/zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 8995E77AD1754396BAA23A39 /* OpenTVRemote/Resources/zh-Hans.lproj */; };
 		696DD5DC0A39076346CB8E68 /* Core/Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7982C948D419702777A2DB64 /* Core/Localization.swift */; };
 		6E27D87BE2D4984B77CDD02E /* OpenTVRemote/Protocols/AndroidTVProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F46C795712B07A22C945795A /* OpenTVRemote/Protocols/AndroidTVProvider.swift */; };
 		79440E8BBEDF87858028F32A /* Core/RemoteModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D138E336444BFDDBAA2A03E7 /* Core/RemoteModels.swift */; };
@@ -92,6 +93,7 @@
 		F42CBAADFC3C216BB2BAD407 /* OpenTVRemote/UI/AppsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenTVRemote/UI/AppsView.swift; sourceTree = SOURCE_ROOT; };
 		F46C795712B07A22C945795A /* OpenTVRemote/Protocols/AndroidTVProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenTVRemote/Protocols/AndroidTVProvider.swift; sourceTree = SOURCE_ROOT; };
 		F95CA865946E1EC2DCB16429 /* OpenTVRemote/Resources/ru.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder; path = OpenTVRemote/Resources/ru.lproj; sourceTree = SOURCE_ROOT; };
+		8995E77AD1754396BAA23A39 /* OpenTVRemote/Resources/zh-Hans.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder; path = OpenTVRemote/Resources/zh-Hans.lproj; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -208,6 +210,7 @@
 				095F8DC4F5DF9AFE82615219 /* OpenTVRemote/Multicast.entitlements */,
 				A4CC6BC01A927E2A78FD3BEC /* OpenTVRemote/PrivacyInfo.xcprivacy */,
 				F95CA865946E1EC2DCB16429 /* OpenTVRemote/Resources/ru.lproj */,
+				8995E77AD1754396BAA23A39 /* OpenTVRemote/Resources/zh-Hans.lproj */,
 				2C435A0479A4B12856FF58A6 /* OpenTVRemote/Resources/en.lproj */,
 			);
 			path = OpenTVRemote;
@@ -288,6 +291,7 @@
 			knownRegions = (
 				en,
 				ru,
+				zh-Hans,
 				Base,
 			);
 			mainGroup = 0D6E4079E36703EBD37C0072;
@@ -310,6 +314,7 @@
 			files = (
 				B14A8354BF18ECEBADE93920 /* OpenTVRemote/PrivacyInfo.xcprivacy in Resources */,
 				67D2DA95E99E32C094D09E62 /* OpenTVRemote/Resources/ru.lproj in Resources */,
+				E13B064B20164289BA6E03C7 /* OpenTVRemote/Resources/zh-Hans.lproj in Resources */,
 				2E25D779992A94C12796C273 /* OpenTVRemote/Resources/en.lproj in Resources */,
 				999FF37E9C5A0FFB78E1CDE2 /* OpenTVRemote/Assets.xcassets in Resources */,
 			);

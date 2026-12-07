@@ -4,6 +4,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
   case system
   case english = "en"
   case russian = "ru"
+  case chinese = "zh-Hans"
   static let defaultsKey = "app-language"
   var id: String { rawValue }
   var title: String {
@@ -11,14 +12,16 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     case .system: L10n.text("System")
     case .english: "English"
     case .russian: "Русский"
+    case .chinese: "中文"
     }
   }
   func resolvedCode(preferredLanguages: [String] = Locale.preferredLanguages) -> String {
     switch self {
     case .english: "en"
     case .russian: "ru"
+    case .chinese: "zh-Hans"
     case .system:
-      Bundle.preferredLocalizations(from: ["en", "ru"], forPreferences: preferredLanguages).first
+      Bundle.preferredLocalizations(from: ["en", "ru", "zh-Hans"], forPreferences: preferredLanguages).first
         ?? "en"
     }
   }
